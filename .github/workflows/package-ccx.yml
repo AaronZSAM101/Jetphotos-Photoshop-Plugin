@@ -58,6 +58,7 @@ jobs:
             main.js \
             manifest.json \
             README.md \
+            README.en.md \
             styles.css
 
       - name: Create manual install archive
@@ -73,6 +74,7 @@ jobs:
             main.js \
             manifest.json \
             README.md \
+            README.en.md \
             styles.css
 
       - name: Upload CCX artifact
