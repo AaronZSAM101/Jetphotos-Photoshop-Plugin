@@ -1,6 +1,5 @@
-**简体中文** | [English](README.en.md)
-
 # Aviation Photo Check Tools 航空照片检查工具
+**简体中文** | [English](README.en.md)
 
 一个用于航空照片检查的 Photoshop UXP 面板。
 
